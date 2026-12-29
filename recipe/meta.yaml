@@ -10,7 +10,7 @@ source:
   sha256: {{ sha256 }}
 
 build:
-  number: 0
+  number: 1
   skip: true  # [py<310]
 
 requirements:
@@ -49,13 +49,11 @@ test:
 about:
   home: https://github.com/python-control/Slycot
   dev_url: https://github.com/python-control/Slycot
-  license: GPL-2.0-only
+  license: GPL-2.0-only  # entire derivative binary is GPL-2.0
   license_family: GPL
-  license_file: LICENSE.txt
-  summary: 'Slycot: a wrapper for the SLICOT control and systems library'
-  description: |
-    Slycot wraps the SLICOT library which is used for control and systems
-    analysis.
+  license_file:
+    - LICENSE.txt  # GPL-2.0 covering slycot & pre-BSD version of slicot
+    - slycot/src/SLICOT-Reference/LICENSE  # propagate the BSD-3-clause notice
 
 extra:
   recipe-maintainers:
