@@ -1,3 +1,5 @@
+DOCKER_PLATFORM:
+- linux/aarch64
 c_compiler:
 - gcc
 c_compiler_version:
@@ -35,5 +37,3 @@ target_platform:
 zip_keys:
 - - c_compiler_version
   - fortran_compiler_version
-- - python
-  - channel_sources
