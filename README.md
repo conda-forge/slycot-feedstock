@@ -7,13 +7,7 @@ Home: https://github.com/python-control/Slycot
 
 Package license: GPL-2.0-only
 
-Summary: Slycot: a wrapper for the SLICOT control and systems library
-
 Development: https://github.com/python-control/Slycot
-
-Slycot wraps the SLICOT library which is used for control and systems
-analysis.
-
 
 Current build status
 ====================
